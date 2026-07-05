@@ -1,0 +1,36 @@
+class Tree
+{
+	int data;
+	Tree left,right;
+	Tree(int data)
+	{
+		this.data=data;
+		left=riht=null;
+	}
+}
+	class BST
+	{
+		Tree root;
+		Tree insert(Node root,int val)
+		{
+			if(root==null)
+			{
+				return new Node(val);
+			}
+			if(val<root.data)
+			{
+				root.left=insert(root.left.val);
+			}
+			else if(val>root.data)
+			{
+				root.right=insert(root.right.val);
+			}
+		return root;
+	}
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		Bst b=new BST();
+		b.insert();
+	}

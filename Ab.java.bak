@@ -1,0 +1,18 @@
+import java.util.Scanner;
+class Ab
+{
+	int a=10;
+	int b=20;
+}
+class B extends Demo
+{
+	int a=100;
+	int b=200;
+}
+class C extends B
+{
+	int a=50;
+	int b=30;
+	m1();
+	System.out.println(this.a+" "+this.b);
+}
